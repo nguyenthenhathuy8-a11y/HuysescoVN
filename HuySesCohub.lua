@@ -8,7 +8,7 @@ local Plr = Players.LocalPlayer
 
 if Settings.Translator == true then
     pcall(function()
-        _G.RedzTranslator = HttpService:JSONDecode(game:HttpGet("https://raw.githubusercontent.com/PlockScripts/newredz/refs/heads/main/NewTranslator/NewBloxFruits/NewPortuguese.json"))
+        _G.RedzTranslator = HttpService:JSONDecode(game:HttpGet("https://raw.githubusercontent.com/nguyenthenhathuy8-a11y/HuysescoVN/refs/heads/main/HuySesCohub.lua"))
     end)
 end
 
@@ -3736,7 +3736,7 @@ function CheckItemBPCRBPCR(v463)
         end
     end
 end
-local vu32 = loadstring(game:HttpGet("https://raw.githubusercontent.com/PlockScripts/Library-ui/refs/heads/main/redz-V5-remake/main.luau"))()
+local vu32 = loadstring(game:HttpGet("https://raw.githubusercontent.com/nguyenthenhathuy8-a11y/HuysescoVN/refs/heads/main/HuySesCohub.lua"))()
 local v466 = vu32:MakeWindow({
     Title = "HuysescoVN hub",
     SubTitle = "Block Fruits",
